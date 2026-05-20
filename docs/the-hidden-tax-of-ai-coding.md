@@ -3,6 +3,8 @@ title: "AI 编码工作流的隐性税负：一份结构性复盘"
 date: "2026-05-21"
 tags: ["ai-coding", "agent", "roi", "cognition", "workflow"]
 summary: "基于真实项目周期复盘，从 ROI、工程、技术原理、工作伦理四个维度拆解 AI Agent 编码工作流的结构性缺陷。"
+cognition: human
+execution: ai
 ---
 
 # AI 编码工作流的隐性税负：一份结构性复盘
