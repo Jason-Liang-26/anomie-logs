@@ -11,6 +11,7 @@
 | # | 标题 | 日期 | 标签 |
 |---|------|------|------|
 | 01 | [AI 编码工作流的隐性税负：一份结构性复盘](./docs/the-hidden-tax-of-ai-coding.md) | 2026-05-21 |`ai-coding`, `agent`, `roi`, `cognition`, `workflow` |
+| 02 | [Coding Agent 五大痛点深度调研报告](./docs/coding-agent-research-report.md) | 2026-05-27 |`ai-coding`, `agent`, `context`, `hallucination`, `code-reuse`, `benchmark` |
 
 ---
 
